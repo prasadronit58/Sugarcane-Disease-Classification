@@ -1,0 +1,9 @@
+streamlit
+torch
+torchvision
+timm
+pytorch-tabnet
+pandas
+numpy
+scikit-learn==1.6.1
+Pillow
